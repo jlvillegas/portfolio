@@ -248,8 +248,6 @@ a.servicio-dato:hover { text-decoration: underline; }
 .texto-largo .pilas { margin-top: 8px; }
 
 /* Sitios */
-.galeria { display: grid; gap: 48px 32px; }
-@media (min-width: 760px) { .galeria { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .sitio { display: grid; gap: 10px; align-content: start; min-width: 0; }
 .sitio h3 { font-size: 1.2rem; font-weight: 700; margin-top: 8px; letter-spacing: -0.01em; }
 .sitio p { color: var(--ink-2); max-width: 60ch; }
@@ -340,3 +338,46 @@ a.servicio-dato:hover { text-decoration: underline; }
 /* Menú con ocho secciones: que no se corte en dos renglones en pantallas medianas */
 .menu a { white-space: nowrap; }
 @media (max-width: 1060px) { .menu { gap: 0; } .menu a { padding: 8px 7px; font-size: 0.9rem; } }
+
+/* Visor de sitios: uno por vez y en grande (11/12/2026).
+   Sin JavaScript los sitios quedan uno debajo del otro, todos visibles. */
+.visor { display: grid; gap: 18px; }
+.visor-pista { display: grid; gap: 56px; }
+.visor-slide { gap: 16px; }
+.visor .ventana { position: relative; max-width: min(100%, calc((82vh - 40px) * 1280 / 614)); width: 100%; margin-inline: auto; transition: border-color .25s, transform .3s, box-shadow .3s; }
+.visor .ventana:hover { transform: translateY(-3px); box-shadow: 0 24px 48px rgba(0,0,0,.18); }
+.visor .ventana-barra span { font-size: 0.85rem; }
+.ventana-fotos { position: relative; display: block; aspect-ratio: 1280 / 614; }
+.ventana-fotos .vista { position: absolute; inset: 0; height: 100%; opacity: 0; transition: opacity 1.2s ease; }
+.ventana-fotos .vista.activa { opacity: 1; }
+.sello-dron { position: absolute; right: 14px; top: 14px; padding: 5px 12px; border-radius: 999px; background: rgba(6, 33, 32, .72); color: #fff; font-family: var(--f-mono); font-size: 0.75rem; letter-spacing: .04em; backdrop-filter: blur(6px); transition: opacity .4s; }
+.ventana-fotos:not(:has(.vista[data-vista="dron"].activa)) .sello-dron { opacity: 0; }
+.vistas-botones { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
+.vistas-botones button { font: inherit; font-size: 0.88rem; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--rule); background: var(--surface); color: var(--ink-2); cursor: pointer; }
+.vistas-botones button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.sitio-texto { display: grid; gap: 14px; align-items: start; width: 100%; max-width: min(100%, calc((82vh - 40px) * 1280 / 614)); margin-inline: auto; }
+@media (min-width: 860px) { .sitio-texto { grid-template-columns: minmax(0, 1fr) auto; gap: 32px; } }
+.sitio-texto h3 { font-size: clamp(1.35rem, 2.4vw, 1.75rem); }
+.sitio-texto p { max-width: 70ch; }
+.sitio-texto .enlaces { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; margin-top: 8px; }
+.destacado-sitio h3::after { content: "Destacado"; display: inline-block; margin-left: 10px; padding: 2px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-family: var(--f-mono); font-size: 0.72rem; font-weight: 500; vertical-align: middle; letter-spacing: .03em; }
+
+/* Con JavaScript: se ve un sitio por vez */
+.js .visor-pista { display: block; }
+.js .visor-slide { display: none; }
+.js .visor-slide.activo { display: grid; animation: entrar-sitio .45s cubic-bezier(.2,.8,.2,1); }
+@keyframes entrar-sitio { from { opacity: 0; transform: translateX(var(--desde, 24px)); } to { opacity: 1; transform: none; } }
+.visor-controles { display: flex; align-items: center; justify-content: center; gap: 18px; }
+.visor-controles[hidden], .visor-lista[hidden] { display: none; }
+.visor-flecha { width: 48px; height: 48px; border-radius: 50%; border: 1px solid var(--rule); background: var(--surface); color: var(--ink); font-size: 1.3rem; cursor: pointer; box-shadow: var(--shadow); transition: border-color .2s, transform .2s; }
+.visor-flecha:hover { border-color: var(--accent); transform: scale(1.06); }
+.visor-cuenta { margin: 0; min-width: 5.5em; text-align: center; font-family: var(--f-mono); font-size: 0.9rem; color: var(--ink-2); }
+.visor-lista { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.visor-lista button { font: inherit; font-size: 0.85rem; padding: 6px 12px; border-radius: 10px; border: 1px solid var(--rule); background: var(--frame); color: var(--ink-2); cursor: pointer; }
+.visor-lista button:hover { border-color: var(--accent); }
+.visor-lista button[aria-current="true"] { background: var(--accent-soft); border-color: var(--accent); color: var(--ink); font-weight: 600; }
+.visor :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) {
+  .js .visor-slide.activo { animation: none; }
+  .ventana-fotos .vista { transition: none; }
+}

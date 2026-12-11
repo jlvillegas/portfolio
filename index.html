@@ -21,8 +21,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Schibsted+Grotesk:wght@600;700;800&display=swap">
-<link rel="stylesheet" href="styles.css?v=20261125">
-<link rel="stylesheet" href="fx.css?v=20261125">
+<link rel="stylesheet" href="styles.css?v=20261211">
+<link rel="stylesheet" href="fx.css?v=20261211">
 <script>
   // Aplica el tema elegido antes de pintar, para que no parpadee.
   var t = null; try { t = localStorage.getItem("tema"); } catch (e) {}
@@ -115,7 +115,7 @@
           <li class="chip" data-url="https://villegascentromedicoodontologico.com/"><span class="led" aria-hidden="true"></span><a href="https://villegascentromedicoodontologico.com/" target="_blank" rel="noopener">Clínica Villegas</a></li>
           <li class="chip" data-url="https://graciela-nicoletti-demo.netlify.app/"><span class="led" aria-hidden="true"></span><a href="https://graciela-nicoletti-demo.netlify.app/" target="_blank" rel="noopener">Inmobiliaria Nicoletti</a></li>
           <li class="chip" data-url="https://nicoletti-tv.netlify.app/"><span class="led" aria-hidden="true"></span><a href="https://nicoletti-tv.netlify.app/" target="_blank" rel="noopener">Nicoletti TV</a></li>
-          <li class="chip" data-url="https://unalome-aparts.netlify.app/"><span class="led" aria-hidden="true"></span><a href="https://unalome-aparts.netlify.app/" target="_blank" rel="noopener">Unalome Aparts</a></li>
+          <li class="chip" data-url="https://unalomemerlo.com.ar/"><span class="led" aria-hidden="true"></span><a href="https://unalomemerlo.com.ar/" target="_blank" rel="noopener">Unalome Aparts</a></li>
           <li class="chip" data-url="https://abuela-lety-demo.netlify.app/"><span class="led" aria-hidden="true"></span><a href="https://abuela-lety-demo.netlify.app/" target="_blank" rel="noopener">Cabañas Abuela Lety</a></li>
           <li class="chip" data-url="https://manjares-de-merlo.netlify.app/"><span class="led" aria-hidden="true"></span><a href="https://manjares-de-merlo.netlify.app/" target="_blank" rel="noopener">Manjares de Merlo</a></li>
           <li class="chip" data-url="https://odontologa-alejandravillegas.netlify.app/"><span class="led" aria-hidden="true"></span><a href="https://odontologa-alejandravillegas.netlify.app/" target="_blank" rel="noopener">Odontóloga Villegas</a></li>
@@ -306,74 +306,129 @@
     <div class="ancho">
       <div class="cabeza-seccion revelar">
         <h2 id="sitios-titulo">Sitios web</h2>
-        <p class="intro">Sitios publicados en Netlify para negocios de la zona: alojamientos, una inmobiliaria, comercios y consultorios. Todos están pensados para que el cliente reciba consultas y pedidos por WhatsApp.</p>
+        <p class="intro">Sitios publicados en Netlify para negocios de la zona: alojamientos, una inmobiliaria, comercios y consultorios. Todos están pensados para que el cliente reciba consultas y pedidos por WhatsApp. Se ven de a uno y en grande: pasalos con las flechas o elegí uno de la lista.</p>
       </div>
-      <div class="galeria">
-        <article class="sitio revelar">
-          <a class="ventana inclinar" href="https://villegasinsumos.com/" target="_blank" rel="noopener" aria-label="Abrir villegasinsumos.com">
+      <div class="visor revelar" data-visor aria-roledescription="carrusel" aria-label="Sitios web, de a uno">
+        <div class="visor-pista">
+        <article class="sitio visor-slide destacado-sitio" id="sitio-unalome" data-nombre="Unalome Aparts" aria-roledescription="sitio" aria-label="Unalome Aparts">
+          <a class="ventana" href="https://unalomemerlo.com.ar/" target="_blank" rel="noopener" aria-label="Abrir el sitio de Unalome Aparts">
+            <span class="ventana-barra" aria-hidden="true"><i></i><i></i><i></i><span>unalomemerlo.com.ar</span></span>
+            <span class="ventana-fotos" data-vistas>
+              <img class="vista activa" data-vista="dron" src="img/unalome-dron.jpg" width="1280" height="614" alt="Toma del dron del sitio de Unalome Aparts: las casas blancas entre el monte, con el título Entre el monte y las sierras.">
+              <img class="vista" data-vista="portada" src="img/unalome.jpg" width="1280" height="614" loading="lazy" alt="Portada del sitio de Unalome Aparts: vista aérea de la piscina y las sierras, con el botón para consultar fechas.">
+              <span class="sello-dron" aria-hidden="true">Toma del dron</span>
+            </span>
+          </a>
+          <div class="vistas-botones" role="group" aria-label="Qué parte de Unalome ver">
+            <button type="button" data-ver="dron" aria-pressed="true">Toma del dron</button>
+            <button type="button" data-ver="portada" aria-pressed="false">Portada</button>
+          </div>
+          <div class="sitio-texto">
+            <div>
+              <h3>Unalome Aparts</h3>
+              <p>Aparts y casas con piscina al pie de la sierra. La portada abre con una vista aérea y la sección "Unalome desde el cielo" pasa una toma del dron sobre el lugar. Tiene las cuatro unidades con sus fotos, piscina, trabajo remoto con Starlink, galería, un mapa ilustrado de cómo llegar y la consulta de fechas armada para WhatsApp.</p>
+            </div>
+            <p class="enlaces"><a class="boton primario" href="https://unalomemerlo.com.ar/" target="_blank" rel="noopener">Abrir el sitio</a></p>
+          </div>
+        </article>
+        <article class="sitio visor-slide" data-nombre="Villegas Insumos" aria-roledescription="sitio" aria-label="Tienda online de Villegas Insumos">
+          <a class="ventana" href="https://villegasinsumos.com/" target="_blank" rel="noopener" aria-label="Abrir villegasinsumos.com">
             <span class="ventana-barra" aria-hidden="true"><i></i><i></i><i></i><span>villegasinsumos.com</span></span>
             <img src="img/villegasinsumos.jpg" width="1280" height="614" loading="lazy" alt="Portada de la tienda Villegas Insumos con el buscador de productos y una foto del local.">
           </a>
-          <h3>Tienda online de Villegas Insumos</h3>
-          <p>Catálogo de más de 200 productos odontológicos y médicos con variantes, búsqueda y categorías. El carrito arma el pedido y lo envía por WhatsApp. El sitio muestra si el local está abierto y tiene modo oscuro.</p>
+          <div class="sitio-texto">
+            <div>
+              <h3>Tienda online de Villegas Insumos</h3>
+              <p>Catálogo de más de 200 productos odontológicos y médicos con variantes, búsqueda y categorías. El carrito arma el pedido y lo envía por WhatsApp. El sitio muestra si el local está abierto y tiene modo oscuro.</p>
+            </div>
+            <p class="enlaces"><a class="boton primario" href="https://villegasinsumos.com/" target="_blank" rel="noopener">Abrir el sitio</a></p>
+          </div>
         </article>
-        <article class="sitio revelar">
-          <a class="ventana inclinar" href="https://graciela-nicoletti-demo.netlify.app/" target="_blank" rel="noopener" aria-label="Abrir el sitio de la inmobiliaria Graciela Nicoletti">
+        <article class="sitio visor-slide" data-nombre="Inmobiliaria Nicoletti" aria-roledescription="sitio" aria-label="Inmobiliaria Graciela Nicoletti">
+          <a class="ventana" href="https://graciela-nicoletti-demo.netlify.app/" target="_blank" rel="noopener" aria-label="Abrir el sitio de la inmobiliaria Graciela Nicoletti">
             <span class="ventana-barra" aria-hidden="true"><i></i><i></i><i></i><span>graciela-nicoletti-demo.netlify.app</span></span>
             <img src="img/graciela-nicoletti.jpg" width="1280" height="614" loading="lazy" alt="Portada del sitio de la inmobiliaria Graciela Nicoletti con el buscador de propiedades sobre la foto de una casa de Merlo.">
           </a>
-          <h3>Inmobiliaria Graciela Nicoletti</h3>
-          <p>Casas, terrenos y campos de Merlo y la región, con buscador por tipo, zona y presupuesto, mapa, favoritos y consulta por WhatsApp con un toque. Las propiedades que bajaron de precio aparecen destacadas. Lo acompaña una pantalla para la TV de la inmobiliaria, que pasa las propiedades con un QR para consultar.</p>
-          <p class="enlaces"><a href="https://nicoletti-tv.netlify.app/" target="_blank" rel="noopener">Ver la pantalla de la TV</a></p>
+          <div class="sitio-texto">
+            <div>
+              <h3>Inmobiliaria Graciela Nicoletti</h3>
+              <p>Casas, terrenos y campos de Merlo y la región, con buscador por tipo, zona y presupuesto, mapa, favoritos y consulta por WhatsApp con un toque. Las propiedades que bajaron de precio aparecen destacadas. Lo acompaña una pantalla para la TV de la inmobiliaria, que pasa las propiedades con un QR para consultar.</p>
+            </div>
+            <p class="enlaces"><a class="boton primario" href="https://graciela-nicoletti-demo.netlify.app/" target="_blank" rel="noopener">Abrir el sitio</a> <a href="https://nicoletti-tv.netlify.app/" target="_blank" rel="noopener">Ver la pantalla de la TV</a></p>
+          </div>
         </article>
-        <article class="sitio revelar">
-          <a class="ventana inclinar" href="https://unalome-aparts.netlify.app/" target="_blank" rel="noopener" aria-label="Abrir el sitio de Unalome Aparts">
-            <span class="ventana-barra" aria-hidden="true"><i></i><i></i><i></i><span>unalome-aparts.netlify.app</span></span>
-            <img src="img/unalome.jpg" width="1280" height="614" loading="lazy" alt="Portada del sitio de Unalome Aparts con su logo y una foto de las sierras de Merlo.">
-          </a>
-          <h3>Unalome Aparts</h3>
-          <p>Aparts solo para adultos al pie de la sierra: comodidades, trabajo remoto con Starlink, fotos, tarifas y una sección muy visual de cómo llegar, porque el lugar queda medio escondido. La consulta de disponibilidad va por WhatsApp.</p>
-        </article>
-        <article class="sitio revelar">
-          <a class="ventana inclinar" href="https://abuela-lety-demo.netlify.app/" target="_blank" rel="noopener" aria-label="Abrir el sitio de Cabañas Abuela Lety">
+        <article class="sitio visor-slide" data-nombre="Abuela Lety" aria-roledescription="sitio" aria-label="Cabañas Abuela Lety">
+          <a class="ventana" href="https://abuela-lety-demo.netlify.app/" target="_blank" rel="noopener" aria-label="Abrir el sitio de Cabañas Abuela Lety">
             <span class="ventana-barra" aria-hidden="true"><i></i><i></i><i></i><span>abuela-lety-demo.netlify.app</span></span>
             <img src="img/abuela-lety.jpg" width="1280" height="614" loading="lazy" alt="Portada del sitio de Cabañas Abuela Lety con la pileta del complejo y las sierras de fondo.">
           </a>
-          <h3>Cabañas Abuela Lety</h3>
-          <p>Complejo familiar a cinco cuadras del centro de Merlo: los dos tipos de cabaña con fotos y lo que incluye cada una, opiniones de Google y Booking, ubicación y consulta por WhatsApp. Es parte de un trabajo con la dueña para mejorar su presencia en internet y conseguir más reservas.</p>
+          <div class="sitio-texto">
+            <div>
+              <h3>Cabañas Abuela Lety</h3>
+              <p>Complejo familiar a cinco cuadras del centro de Merlo: los dos tipos de cabaña con fotos y lo que incluye cada una, opiniones de Google y Booking, ubicación y consulta por WhatsApp. Es parte de un trabajo con la dueña para mejorar su presencia en internet y conseguir más reservas.</p>
+            </div>
+            <p class="enlaces"><a class="boton primario" href="https://abuela-lety-demo.netlify.app/" target="_blank" rel="noopener">Abrir el sitio</a></p>
+          </div>
         </article>
-        <article class="sitio revelar">
-          <a class="ventana inclinar" href="https://villegascentromedicoodontologico.com/" target="_blank" rel="noopener" aria-label="Abrir el sitio de la Clínica Villegas">
+        <article class="sitio visor-slide" data-nombre="Clínica Villegas" aria-roledescription="sitio" aria-label="Sitio de la Clínica Villegas">
+          <a class="ventana" href="https://villegascentromedicoodontologico.com/" target="_blank" rel="noopener" aria-label="Abrir el sitio de la Clínica Villegas">
             <span class="ventana-barra" aria-hidden="true"><i></i><i></i><i></i><span>villegascentromedicoodontologico.com</span></span>
             <img src="img/clinica-villegas-web.jpg" width="1280" height="614" loading="lazy" alt="Portada del sitio de la Clínica Villegas con los botones para pedir turno y urgencias.">
           </a>
-          <h3>Sitio de la Clínica Villegas</h3>
-          <p>Turnos y urgencias por WhatsApp, equipo, servicios y opiniones de Google. Comparte la identidad visual con el sistema de gestión.</p>
+          <div class="sitio-texto">
+            <div>
+              <h3>Sitio de la Clínica Villegas</h3>
+              <p>Turnos y urgencias por WhatsApp, equipo, servicios y opiniones de Google. Comparte la identidad visual con el sistema de gestión.</p>
+            </div>
+            <p class="enlaces"><a class="boton primario" href="https://villegascentromedicoodontologico.com/" target="_blank" rel="noopener">Abrir el sitio</a></p>
+          </div>
         </article>
-        <article class="sitio revelar">
-          <a class="ventana inclinar" href="https://manjares-de-merlo.netlify.app/" target="_blank" rel="noopener" aria-label="Abrir la propuesta de tienda de Manjares de Merlo">
+        <article class="sitio visor-slide" data-nombre="Manjares de Merlo" aria-roledescription="sitio" aria-label="Manjares de Merlo (propuesta)">
+          <a class="ventana" href="https://manjares-de-merlo.netlify.app/" target="_blank" rel="noopener" aria-label="Abrir la propuesta de tienda de Manjares de Merlo">
             <span class="ventana-barra" aria-hidden="true"><i></i><i></i><i></i><span>manjares-de-merlo.netlify.app</span></span>
             <img src="img/manjares-de-merlo.jpg" width="1280" height="614" loading="lazy" alt="Portada de la tienda de Manjares de Merlo con el alfajor premiado Black y el botón para comprar.">
           </a>
-          <h3>Manjares de Merlo (propuesta)</h3>
-          <p>Propuesta de tienda online para una fábrica de alfajores multipremiada de la Villa: la línea de campeones, tienda con carrito, premios, locales y envíos a todo el país. Es una demo con precios de referencia.</p>
+          <div class="sitio-texto">
+            <div>
+              <h3>Manjares de Merlo (propuesta)</h3>
+              <p>Propuesta de tienda online para una fábrica de alfajores multipremiada de la Villa: la línea de campeones, tienda con carrito, premios, locales y envíos a todo el país. Es una demo con precios de referencia.</p>
+            </div>
+            <p class="enlaces"><a class="boton primario" href="https://manjares-de-merlo.netlify.app/" target="_blank" rel="noopener">Abrir el sitio</a></p>
+          </div>
         </article>
-        <article class="sitio revelar">
-          <a class="ventana inclinar" href="https://odontologa-alejandravillegas.netlify.app/" target="_blank" rel="noopener" aria-label="Abrir el sitio de la odontóloga Alejandra Villegas">
+        <article class="sitio visor-slide" data-nombre="Alejandra Villegas" aria-roledescription="sitio" aria-label="Marca personal de una odontóloga">
+          <a class="ventana" href="https://odontologa-alejandravillegas.netlify.app/" target="_blank" rel="noopener" aria-label="Abrir el sitio de la odontóloga Alejandra Villegas">
             <span class="ventana-barra" aria-hidden="true"><i></i><i></i><i></i><span>odontologa-alejandravillegas.netlify.app</span></span>
             <img src="img/alejandra-villegas.jpg" width="1280" height="614" loading="lazy" alt="Portada del sitio de la odontóloga Alejandra Villegas con su logo y una foto atendiendo.">
           </a>
-          <h3>Marca personal de una odontóloga</h3>
-          <p>Odontología y armonización orofacial: tratamientos, enfoque profesional y contacto, con una identidad propia distinta de la clínica.</p>
+          <div class="sitio-texto">
+            <div>
+              <h3>Marca personal de una odontóloga</h3>
+              <p>Odontología y armonización orofacial: tratamientos, enfoque profesional y contacto, con una identidad propia distinta de la clínica.</p>
+            </div>
+            <p class="enlaces"><a class="boton primario" href="https://odontologa-alejandravillegas.netlify.app/" target="_blank" rel="noopener">Abrir el sitio</a></p>
+          </div>
         </article>
-        <article class="sitio revelar">
-          <a class="ventana inclinar" href="https://franciscus-merlo-san-luis.netlify.app/" target="_blank" rel="noopener" aria-label="Abrir el sitio de la Residencia Franciscus">
+        <article class="sitio visor-slide" data-nombre="Residencia Franciscus" aria-roledescription="sitio" aria-label="Residencia Franciscus">
+          <a class="ventana" href="https://franciscus-merlo-san-luis.netlify.app/" target="_blank" rel="noopener" aria-label="Abrir el sitio de la Residencia Franciscus">
             <span class="ventana-barra" aria-hidden="true"><i></i><i></i><i></i><span>franciscus-merlo-san-luis.netlify.app</span></span>
             <img src="img/franciscus.jpg" width="1280" height="614" loading="lazy" alt="Portada del sitio de la Residencia Franciscus con una foto de la casa entre pinos.">
           </a>
-          <h3>Residencia Franciscus</h3>
-          <p>Modalidades de residencia, servicios, galería y consultas por WhatsApp para una residencia de personas mayores en Merlo.</p>
+          <div class="sitio-texto">
+            <div>
+              <h3>Residencia Franciscus</h3>
+              <p>Modalidades de residencia, servicios, galería y consultas por WhatsApp para una residencia de personas mayores en Merlo.</p>
+            </div>
+            <p class="enlaces"><a class="boton primario" href="https://franciscus-merlo-san-luis.netlify.app/" target="_blank" rel="noopener">Abrir el sitio</a></p>
+          </div>
         </article>
+        </div>
+        <div class="visor-controles" hidden>
+          <button type="button" class="visor-flecha" data-ir="-1" aria-label="Sitio anterior"><span aria-hidden="true">←</span></button>
+          <p class="visor-cuenta" aria-live="polite"><span data-actual>1</span> de <span data-total>8</span></p>
+          <button type="button" class="visor-flecha" data-ir="1" aria-label="Sitio siguiente"><span aria-hidden="true">→</span></button>
+        </div>
+        <div class="visor-lista" role="group" aria-label="Elegir un sitio" hidden></div>
       </div>
     </div>
   </section>
@@ -575,7 +630,7 @@
   </div>
 </footer>
 
-<script src="script.js?v=20261125" defer></script>
-<script src="fx.js?v=20261125" defer></script>
+<script src="script.js?v=20261211" defer></script>
+<script src="fx.js?v=20261211" defer></script>
 </body>
 </html>
